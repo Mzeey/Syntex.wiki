@@ -5,7 +5,7 @@ Syntex is a personal AI assistant that can perform a variety of tasks for the us
 Syntex is built using C#, with a library architecture that allows it to be called from a variety of applications. Syntex integrates natural language processing and voice recognition technologies to enable it to understand and interpret user input and recognize and respond to voice commands. Syntex also integrates with third-party services and platforms, such as calendar applications or task management tools, as needed.
 
 ## Technology stack
-C#
+* C#
 * Natural language processing library (e.g. Stanford NLP)
 * Voice recognition library (e.g. CMU Sphinx)
 * Third-party integration libraries (e.g. Google Calendar API)
